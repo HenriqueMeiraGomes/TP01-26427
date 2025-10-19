@@ -1,0 +1,174 @@
+Player,Country,Year,Surface,Aces,DoubleFaults,FirstServe%,FirstServeWon%,SecondServeWon%,BreakPointsSaved%,BreakPointsWon%,Wins,Losses,WinRate,Titles,GrandSlams,PrizeMoney,RankEndYear,Age,TournamentsPlayed,BestTournament
+Alexander Zverev,Germany,2013,Clay,224,119,59.1,69.7,51.3,60.6,36.2,27,2,93.1,2,0,3077601,113,16,13,Rome Masters
+Alexander Zverev,Germany,2014,Clay,258,86,63.7,70.7,50.4,61.0,37.6,24,2,92.3,5,0,4455025,113,17,12,Rome Masters
+Alexander Zverev,Germany,2015,Clay,297,101,58.4,72.5,49.7,58.8,43.7,37,2,94.9,4,0,5288226,82,18,10,Rome Masters
+Alexander Zverev,Germany,2016,Clay,344,71,62.7,72.2,50.8,57.8,39.4,36,2,94.7,5,0,5432652,89,19,13,Rome Masters
+Alexander Zverev,Germany,2017,Clay,349,59,63.4,72.8,52.9,64.7,40.3,33,4,89.2,6,0,5779276,76,20,17,Rome Masters
+Alexander Zverev,Germany,2018,Clay,430,90,68.2,79.2,55.5,63.1,34.8,42,2,95.5,5,0,6168673,68,21,12,Rome Masters
+Alexander Zverev,Germany,2019,Clay,479,64,66.7,79.9,52.7,62.4,43.1,53,2,96.4,6,0,7279378,55,22,16,Rome Masters
+Alexander Zverev,Germany,2020,Clay,523,55,70.9,73.9,56.0,62.1,47.4,45,2,95.7,8,0,7501907,53,23,15,Rome Masters
+Alexander Zverev,Germany,2021,Clay,549,52,72.2,81.1,55.6,65.8,43.3,37,2,94.9,7,0,6542330,36,24,19,Rome Masters
+Alexander Zverev,Germany,2022,Clay,586,55,72.0,78.2,50.1,69.3,41.6,47,2,95.9,7,0,7364959,19,25,18,Rome Masters
+Alexander Zverev,Germany,2023,Clay,576,36,69.6,76.1,59.4,71.3,48.7,46,2,95.8,8,0,7552620,18,26,17,Rome Masters
+Alexander Zverev,Germany,2024,Clay,544,35,69.4,79.2,57.4,69.3,41.5,41,2,95.3,8,0,8379564,30,27,21,Rome Masters
+Andy Murray,Great Britain,2003,Hard,358,95,62.6,70.4,53.4,57.5,39.0,16,2,88.9,2,3,2516796,135,16,11,Wimbledon
+Andy Murray,Great Britain,2004,Hard,358,109,61.1,67.2,49.6,63.3,41.9,23,4,85.2,3,3,4431082,112,17,11,Wimbledon
+Andy Murray,Great Britain,2005,Hard,420,92,60.8,72.2,49.2,57.8,39.6,29,2,93.5,1,3,2978460,114,18,14,Wimbledon
+Andy Murray,Great Britain,2006,Clay,380,95,66.0,69.0,53.5,60.2,41.5,29,5,85.3,3,3,3808706,84,19,16,Wimbledon
+Andy Murray,Great Britain,2007,Hard,447,87,66.9,75.6,54.3,59.1,42.7,28,2,93.3,4,3,4079833,90,20,14,Wimbledon
+Andy Murray,Great Britain,2008,Hard,518,61,65.0,74.0,53.4,65.6,43.2,40,2,95.2,6,3,6251314,60,21,15,Wimbledon
+Andy Murray,Great Britain,2009,Hard,579,57,63.0,78.0,55.5,64.7,41.9,47,2,95.9,6,3,6866551,54,22,16,Wimbledon
+Andy Murray,Great Britain,2010,Hard,571,50,70.0,73.8,53.3,61.7,40.2,46,2,95.8,6,3,7622585,48,23,19,Wimbledon
+Andy Murray,Great Britain,2011,Hard,645,39,70.6,80.1,58.2,67.9,45.3,44,2,95.7,8,3,7514977,47,24,22,Wimbledon
+Andy Murray,Great Britain,2012,Hard,639,50,68.7,78.5,55.0,69.3,46.1,46,2,95.8,8,3,7651558,33,25,22,Wimbledon
+Andy Murray,Great Britain,2013,Hard,763,42,69.4,80.2,56.6,66.8,46.9,45,2,95.7,7,3,8421027,37,26,20,Wimbledon
+Andy Murray,Great Britain,2014,Hard,669,44,72.5,78.1,54.4,63.1,48.0,53,2,96.4,9,3,9871451,20,27,21,Wimbledon
+Andy Murray,Great Britain,2015,Hard,718,49,72.1,83.1,52.9,68.0,42.8,40,4,90.9,9,3,9106023,39,28,21,Wimbledon
+Andy Murray,Great Britain,2016,Hard,717,40,70.8,77.2,55.4,66.9,41.8,55,2,96.5,8,3,9574564,37,29,20,Wimbledon
+Andy Murray,Great Britain,2017,Hard,591,30,67.2,76.2,52.8,64.2,41.4,55,2,96.5,5,3,8321464,40,30,20,Wimbledon
+Andy Murray,Great Britain,2018,Hard,593,61,65.4,76.5,55.2,64.1,43.5,45,2,95.7,5,3,6915711,44,31,15,Wimbledon
+Andy Murray,Great Britain,2019,Hard,545,73,71.2,77.0,52.8,63.1,39.6,47,2,95.9,6,3,7056634,41,32,16,Wimbledon
+Andy Murray,Great Britain,2020,Grass,586,74,66.9,73.9,53.2,61.4,43.5,41,2,95.3,4,3,5176365,72,33,17,Wimbledon
+Andy Murray,Great Britain,2021,Hard,462,64,62.3,70.1,53.7,59.8,39.2,33,2,94.3,7,3,5880701,89,34,15,Wimbledon
+Andy Murray,Great Britain,2022,Hard,381,85,60.1,70.8,48.5,60.3,35.1,35,2,94.6,3,3,4537743,96,35,13,Wimbledon
+Andy Murray,Great Britain,2023,Hard,322,97,63.1,72.2,51.6,58.5,39.6,25,5,83.3,3,3,3660842,99,36,15,Wimbledon
+Andy Murray,Great Britain,2024,Hard,341,113,58.1,71.8,52.3,54.9,40.5,32,2,94.1,3,3,4534349,106,37,15,Wimbledon
+Carlos Alcaraz,Spain,2019,Hard,333,82,57.6,73.4,52.1,57.5,36.8,15,9,62.5,2,3,2434554,117,16,12,Wimbledon
+Carlos Alcaraz,Spain,2020,Hard,329,123,61.4,72.9,47.2,57.6,43.0,19,2,90.5,4,3,3791437,114,17,10,Wimbledon
+Carlos Alcaraz,Spain,2021,Hard,391,103,61.1,71.6,53.0,59.5,45.7,29,2,93.5,2,3,3626732,108,18,15,Wimbledon
+Carlos Alcaraz,Spain,2022,Hard,377,82,61.5,73.4,51.8,60.4,45.4,29,2,93.5,4,3,4403141,92,19,14,Wimbledon
+Carlos Alcaraz,Spain,2023,Hard,469,86,68.0,76.5,52.2,61.4,38.4,35,2,94.6,6,3,5812301,91,20,16,Wimbledon
+Carlos Alcaraz,Spain,2024,Hard,477,73,66.8,68.9,53.0,60.0,40.5,43,2,95.6,6,3,7621817,73,21,21,Wimbledon
+Daniil Medvedev,Russia,2012,Hard,349,117,59.2,71.9,44.3,59.6,41.7,23,15,60.5,3,1,3286130,122,16,18,US Open
+Daniil Medvedev,Russia,2013,Hard,301,98,62.4,68.3,51.0,62.6,42.1,24,2,92.3,3,1,3465526,123,17,12,US Open
+Daniil Medvedev,Russia,2014,Hard,391,103,63.9,71.0,53.4,58.4,38.6,27,2,93.1,6,1,4964781,96,18,11,US Open
+Daniil Medvedev,Russia,2015,Grass,502,83,66.3,72.4,49.2,63.0,36.7,40,2,95.2,6,1,6280715,83,19,17,US Open
+Daniil Medvedev,Russia,2016,Hard,428,78,63.6,72.5,54.7,60.8,42.1,31,2,93.9,5,1,6016218,86,20,12,US Open
+Daniil Medvedev,Russia,2017,Hard,495,67,62.6,78.3,49.0,64.8,43.6,35,2,94.6,5,1,5382996,77,21,15,US Open
+Daniil Medvedev,Russia,2018,Hard,613,51,67.7,75.0,52.7,67.4,40.5,38,2,95.0,6,1,6024425,62,22,18,US Open
+Daniil Medvedev,Russia,2019,Hard,573,57,69.8,79.2,55.3,68.2,40.3,43,2,95.6,8,1,7166000,48,23,13,US Open
+Daniil Medvedev,Russia,2020,Hard,623,64,69.7,80.2,57.3,67.4,44.2,42,2,95.5,8,1,8657695,40,24,15,US Open
+Daniil Medvedev,Russia,2021,Hard,659,53,68.1,76.1,55.5,68.0,45.0,56,2,96.6,7,1,8002900,30,25,17,US Open
+Daniil Medvedev,Russia,2022,Hard,669,44,69.3,80.6,57.1,63.6,44.2,56,2,96.6,8,1,8642670,30,26,22,US Open
+Daniil Medvedev,Russia,2023,Hard,692,26,70.4,82.4,55.3,67.6,41.1,43,2,95.6,9,1,8037251,32,27,19,US Open
+Daniil Medvedev,Russia,2024,Hard,665,44,70.2,79.1,55.5,68.4,43.8,59,2,96.7,6,1,7713625,28,28,18,US Open
+Jannik Sinner,Italy,2017,Hard,287,110,60.7,68.1,52.3,58.9,38.1,18,2,90.0,1,1,1942810,110,16,10,Australian Open
+Jannik Sinner,Italy,2018,Clay,275,100,58.0,70.3,52.3,54.6,41.7,27,2,93.1,3,1,3679062,120,17,14,Australian Open
+Jannik Sinner,Italy,2019,Hard,421,83,60.9,72.9,52.8,58.9,40.6,29,2,93.5,5,1,5052548,108,18,14,Australian Open
+Jannik Sinner,Italy,2020,Hard,440,97,64.5,71.8,53.2,56.1,41.3,31,2,93.9,3,1,4235072,87,19,15,Australian Open
+Jannik Sinner,Italy,2021,Hard,477,88,63.7,71.9,49.2,61.3,41.0,34,2,94.4,4,1,4922960,86,20,14,Australian Open
+Jannik Sinner,Italy,2022,Hard,538,78,66.1,73.0,53.8,61.7,41.9,45,2,95.7,5,1,6298613,76,21,13,Australian Open
+Jannik Sinner,Italy,2023,Hard,464,64,67.4,72.8,54.6,68.0,38.7,42,2,95.5,7,1,8157671,71,22,17,Australian Open
+Jannik Sinner,Italy,2024,Hard,636,68,67.7,76.3,52.2,64.3,45.7,34,8,81.0,7,1,7252301,54,23,20,Australian Open
+Marat Safin,Russia,2000,Hard,463,86,64.1,75.8,49.6,61.0,39.1,41,2,95.3,6,0,6452873,72,20,16,Australian Open
+Marat Safin,Russia,2001,Hard,467,52,67.3,73.3,58.3,64.6,39.9,28,5,84.8,4,1,5543286,83,21,17,Australian Open
+Marat Safin,Russia,2002,Hard,584,67,64.6,77.7,53.6,64.3,41.1,37,2,94.9,6,0,5704483,62,22,15,Australian Open
+Marat Safin,Russia,2003,Hard,604,63,72.0,82.6,53.0,65.2,44.4,41,2,95.3,6,1,7286645,62,23,20,Australian Open
+Marat Safin,Russia,2004,Hard,639,53,66.6,78.3,55.4,65.6,43.4,47,2,95.9,8,0,7221472,32,24,18,Australian Open
+Marat Safin,Russia,2005,Hard,705,52,70.3,75.8,56.8,70.5,40.7,44,2,95.7,7,1,8309031,35,25,19,Australian Open
+Marat Safin,Russia,2006,Hard,677,30,68.2,77.0,55.5,67.3,46.3,42,2,95.5,9,1,8873140,28,26,18,Australian Open
+Marat Safin,Russia,2007,Hard,677,40,68.3,75.8,58.3,65.0,43.8,47,2,95.9,9,1,9435123,36,27,20,Australian Open
+Marat Safin,Russia,2008,Hard,689,47,70.1,82.9,53.7,67.7,46.5,47,2,95.9,9,0,7877155,40,28,18,Australian Open
+Marat Safin,Russia,2009,Hard,682,27,68.3,76.8,52.5,66.7,42.8,44,2,95.7,7,1,8309740,36,29,18,Australian Open
+Marat Safin,Russia,2010,Hard,684,48,66.5,75.2,55.0,65.4,47.7,41,2,95.3,8,1,8042415,43,30,19,Australian Open
+Marat Safin,Russia,2011,Hard,641,69,68.3,76.6,54.3,70.9,48.4,42,2,95.5,8,1,8436229,38,31,20,Australian Open
+Marat Safin,Russia,2012,Hard,551,59,64.6,77.3,50.6,60.6,40.9,38,2,95.0,7,0,6468104,69,32,15,Australian Open
+Marat Safin,Russia,2013,Hard,480,75,65.8,72.8,54.7,63.7,38.9,38,2,95.0,6,0,6045918,87,33,15,Australian Open
+Marat Safin,Russia,2014,Hard,471,64,63.3,76.9,54.1,62.1,37.6,39,2,95.1,6,0,5966539,68,34,17,Australian Open
+Marat Safin,Russia,2015,Hard,471,93,61.6,70.3,53.8,56.3,33.4,40,2,95.2,3,0,4797245,103,35,12,Australian Open
+Marat Safin,Russia,2016,Hard,395,92,60.5,74.3,51.9,59.9,38.4,22,10,68.8,1,0,2677344,121,36,15,Australian Open
+Marat Safin,Russia,2017,Hard,301,115,62.3,70.1,49.9,59.6,35.8,23,4,85.2,3,0,3496961,104,37,12,Australian Open
+Marat Safin,Russia,2018,Hard,335,107,61.9,69.7,49.7,56.0,32.2,23,5,82.1,3,0,3546595,120,38,14,Australian Open
+Marat Safin,Russia,2019,Hard,312,126,60.9,66.1,53.8,64.4,39.3,23,2,92.0,2,0,2991519,114,39,11,Australian Open
+Marat Safin,Russia,2020,Hard,309,110,59.7,72.1,51.6,54.9,35.4,25,2,92.6,3,1,4973998,115,40,9,Australian Open
+Novak Djokovic,Serbia,2003,Hard,324,109,64.1,68.0,46.1,60.5,39.0,23,3,88.5,2,24,4238439,115,16,13,Australian Open
+Novak Djokovic,Serbia,2004,Hard,401,100,65.3,70.8,49.9,56.1,42.3,19,2,90.5,3,24,4526465,104,17,11,Australian Open
+Novak Djokovic,Serbia,2005,Hard,337,88,62.3,68.0,49.9,55.2,34.8,23,4,85.2,4,24,3980846,109,18,13,Australian Open
+Novak Djokovic,Serbia,2006,Clay,340,76,65.0,74.6,50.5,56.9,39.5,25,6,80.6,4,24,3945785,91,19,15,Australian Open
+Novak Djokovic,Serbia,2007,Hard,531,88,67.8,77.2,53.8,62.7,37.7,31,2,93.9,4,24,4449644,66,20,15,Australian Open
+Novak Djokovic,Serbia,2008,Hard,505,76,65.8,72.3,53.2,59.7,39.1,39,2,95.1,6,24,6134434,55,21,16,Australian Open
+Novak Djokovic,Serbia,2009,Hard,609,57,65.8,74.1,52.7,63.9,46.2,46,2,95.8,8,24,7854085,61,22,19,Australian Open
+Novak Djokovic,Serbia,2010,Hard,609,41,67.4,73.8,58.0,64.0,41.9,44,2,95.7,6,24,6581068,58,23,16,Australian Open
+Novak Djokovic,Serbia,2011,Hard,655,42,67.5,76.8,55.3,60.1,50.6,43,3,93.5,8,24,8798470,40,24,22,Australian Open
+Novak Djokovic,Serbia,2012,Hard,627,59,66.8,74.4,56.9,69.6,38.5,46,2,95.8,7,24,7083439,27,25,15,Australian Open
+Novak Djokovic,Serbia,2013,Hard,740,41,70.3,79.2,56.1,63.1,43.6,55,2,96.5,9,24,9977012,26,26,16,Australian Open
+Novak Djokovic,Serbia,2014,Hard,705,52,69.3,74.9,54.7,66.0,42.0,45,2,95.7,9,24,8811310,38,27,22,Australian Open
+Novak Djokovic,Serbia,2015,Grass,783,43,71.0,80.0,54.8,68.2,48.0,49,2,96.1,9,24,9923202,36,28,20,Australian Open
+Novak Djokovic,Serbia,2016,Grass,818,51,73.2,77.0,56.9,69.7,45.4,54,2,96.4,9,24,8636600,47,29,17,Australian Open
+Novak Djokovic,Serbia,2017,Hard,614,43,68.7,77.6,54.1,63.5,51.5,51,2,96.2,8,24,7911382,26,30,14,Australian Open
+Novak Djokovic,Serbia,2018,Hard,653,55,69.0,79.4,54.0,63.0,47.9,45,2,95.7,8,24,7268605,55,31,18,Australian Open
+Novak Djokovic,Serbia,2019,Hard,566,59,65.5,73.6,55.8,63.1,44.9,39,2,95.1,3,24,4956448,65,32,18,Australian Open
+Novak Djokovic,Serbia,2020,Hard,480,85,67.2,73.5,55.3,67.6,40.3,45,2,95.7,6,24,7869043,65,33,17,Australian Open
+Novak Djokovic,Serbia,2021,Hard,483,93,65.4,72.2,52.0,57.9,37.7,33,2,94.3,5,24,5420704,84,34,16,Australian Open
+Novak Djokovic,Serbia,2022,Hard,413,91,64.0,69.8,51.5,65.5,36.7,31,2,93.9,4,24,4786805,88,35,13,Australian Open
+Novak Djokovic,Serbia,2023,Hard,385,102,63.8,74.5,49.0,63.7,33.9,27,2,93.1,5,24,4919518,94,36,12,Australian Open
+Novak Djokovic,Serbia,2024,Hard,312,118,65.3,70.1,50.8,58.2,37.8,32,2,94.1,2,24,3818693,107,37,14,Australian Open
+Rafael Nadal,Spain,2002,Clay,256,107,60.1,71.1,48.1,56.4,42.7,29,2,93.5,3,22,4137142,124,16,15,Roland Garros
+Rafael Nadal,Spain,2003,Clay,353,99,57.4,70.0,54.7,64.3,41.7,17,12,58.6,4,22,3436678,102,17,13,Roland Garros
+Rafael Nadal,Spain,2004,Clay,306,76,62.3,71.9,51.2,63.3,37.5,29,2,93.5,3,22,5002835,96,18,12,Roland Garros
+Rafael Nadal,Spain,2005,Clay,366,64,63.5,74.6,50.3,62.6,39.5,36,2,94.7,6,22,6106546,83,19,13,Roland Garros
+Rafael Nadal,Spain,2006,Clay,397,87,67.1,71.5,51.3,58.9,41.6,35,2,94.6,7,22,7242528,87,20,15,Roland Garros
+Rafael Nadal,Spain,2007,Clay,431,49,66.2,72.2,53.7,65.2,44.1,35,4,89.7,6,22,6757829,73,21,18,Roland Garros
+Rafael Nadal,Spain,2008,Clay,449,63,70.2,79.6,54.3,64.5,41.3,37,2,94.9,8,22,7996926,57,22,16,Roland Garros
+Rafael Nadal,Spain,2009,Clay,469,33,71.0,77.1,58.9,63.3,39.9,46,2,95.8,7,22,7393530,39,23,22,Roland Garros
+Rafael Nadal,Spain,2010,Clay,525,54,66.6,75.4,55.1,66.0,45.5,50,2,96.2,7,22,8875763,39,24,19,Roland Garros
+Rafael Nadal,Spain,2011,Clay,530,34,67.8,78.3,56.4,69.8,48.1,53,2,96.4,7,22,7674108,32,25,22,Roland Garros
+Rafael Nadal,Spain,2012,Clay,566,50,69.4,79.0,53.5,65.3,43.7,42,2,95.5,9,22,7742832,26,26,20,Roland Garros
+Rafael Nadal,Spain,2013,Clay,547,36,72.0,79.3,55.6,66.7,44.0,53,2,96.4,9,22,9832451,36,27,20,Roland Garros
+Rafael Nadal,Spain,2014,Clay,534,51,68.7,79.3,56.2,54.5,41.8,54,2,96.4,9,22,8385079,35,28,17,Roland Garros
+Rafael Nadal,Spain,2015,Hard,705,59,73.1,81.6,54.1,66.9,41.8,48,2,96.0,8,22,7829032,41,29,19,Roland Garros
+Rafael Nadal,Spain,2016,Clay,532,61,68.1,79.4,55.0,61.4,41.2,45,2,95.7,7,22,7337877,41,30,21,Roland Garros
+Rafael Nadal,Spain,2017,Grass,760,41,66.3,77.1,57.0,60.6,49.5,41,2,95.3,6,22,5980976,53,31,15,Roland Garros
+Rafael Nadal,Spain,2018,Clay,472,56,66.7,73.3,55.5,63.6,48.6,49,2,96.1,7,22,7268754,51,32,17,Roland Garros
+Rafael Nadal,Spain,2019,Clay,432,72,66.7,73.5,55.7,60.0,41.8,40,2,95.2,6,22,5863881,68,33,15,Roland Garros
+Rafael Nadal,Spain,2020,Clay,353,78,64.2,74.6,55.7,60.7,44.6,31,2,93.9,4,22,4729372,77,34,14,Roland Garros
+Rafael Nadal,Spain,2021,Clay,385,80,65.8,74.7,52.1,59.1,40.7,34,2,94.4,2,22,3901048,93,35,13,Roland Garros
+Rafael Nadal,Spain,2022,Clay,358,107,63.2,71.1,56.7,55.6,37.6,31,2,93.9,2,22,3703260,91,36,14,Roland Garros
+Rafael Nadal,Spain,2023,Clay,276,107,58.4,71.6,50.1,59.7,37.7,35,2,94.6,4,22,5000355,109,37,13,Roland Garros
+Rafael Nadal,Spain,2024,Clay,241,118,63.6,68.2,50.8,64.0,30.7,20,2,90.9,1,22,2141308,119,38,9,Roland Garros
+Roger Federer,Switzerland,2000,Grass,520,81,64.0,72.9,49.4,62.1,39.3,33,2,94.3,3,20,4115978,74,19,16,Wimbledon
+Roger Federer,Switzerland,2001,Grass,570,80,64.1,71.2,51.8,66.7,37.7,31,2,93.9,5,20,5340972,79,20,13,Wimbledon
+Roger Federer,Switzerland,2002,Grass,620,69,63.7,75.1,53.9,63.5,39.3,35,2,94.6,6,20,5934574,60,21,17,Wimbledon
+Roger Federer,Switzerland,2003,Grass,680,73,67.7,76.3,51.9,60.3,37.2,41,2,95.3,6,20,7305674,54,22,20,Wimbledon
+Roger Federer,Switzerland,2004,Grass,703,50,67.6,75.6,58.2,63.3,40.3,46,2,95.8,8,20,7381821,53,23,19,Wimbledon
+Roger Federer,Switzerland,2005,Grass,767,59,69.7,75.9,57.9,62.5,40.6,42,2,95.5,9,20,7615733,55,24,17,Wimbledon
+Roger Federer,Switzerland,2006,Grass,771,56,67.3,77.9,60.0,71.9,47.6,49,2,96.1,10,20,8670319,23,25,22,Wimbledon
+Roger Federer,Switzerland,2007,Grass,820,33,72.5,75.6,59.0,60.8,44.7,40,4,90.9,9,20,7349424,15,26,22,Wimbledon
+Roger Federer,Switzerland,2008,Grass,836,29,72.3,79.0,57.5,70.0,42.9,48,2,96.0,8,20,9056283,41,27,19,Wimbledon
+Roger Federer,Switzerland,2009,Grass,841,15,70.9,78.0,52.5,63.7,47.9,56,2,96.6,8,20,8381612,16,28,20,Wimbledon
+Roger Federer,Switzerland,2010,Grass,817,51,66.6,79.5,53.3,69.0,46.6,44,2,95.7,8,20,7189975,20,29,17,Wimbledon
+Roger Federer,Switzerland,2011,Grass,710,30,71.9,78.3,51.3,67.1,44.4,44,2,95.7,10,20,9514639,48,30,20,Wimbledon
+Roger Federer,Switzerland,2012,Grass,725,41,68.7,76.8,55.3,62.8,42.3,38,3,92.7,7,20,6529088,51,31,20,Wimbledon
+Roger Federer,Switzerland,2013,Grass,685,40,66.6,74.7,54.5,64.2,43.1,39,2,95.1,6,20,6014639,52,32,16,Wimbledon
+Roger Federer,Switzerland,2014,Grass,648,41,66.8,74.0,51.7,65.4,42.0,35,2,94.6,4,20,5190259,67,33,18,Wimbledon
+Roger Federer,Switzerland,2015,Grass,566,64,64.3,72.1,51.2,64.0,39.4,32,2,94.1,4,20,4887763,74,34,13,Wimbledon
+Roger Federer,Switzerland,2016,Grass,476,93,66.2,71.2,51.1,63.9,35.6,35,2,94.6,5,20,5397962,95,35,12,Wimbledon
+Roger Federer,Switzerland,2017,Grass,447,84,60.9,71.7,55.0,54.4,39.7,28,7,80.0,6,20,6779887,117,36,16,Wimbledon
+Roger Federer,Switzerland,2018,Grass,394,93,62.6,69.1,50.7,58.4,35.0,36,2,94.7,2,20,4288674,93,37,12,Wimbledon
+Roger Federer,Switzerland,2019,Hard,291,94,60.2,67.6,48.1,55.7,34.9,24,2,92.3,3,20,4810773,125,38,9,Wimbledon
+Roger Federer,Switzerland,2020,Grass,302,122,57.1,73.0,48.8,53.9,32.9,18,3,85.7,1,20,1836410,113,39,11,Wimbledon
+Roger Federer,Switzerland,2021,Grass,320,109,60.9,65.7,53.9,53.1,41.8,19,2,90.5,2,20,3238313,127,40,11,Wimbledon
+Stan Wawrinka,Switzerland,2001,Clay,251,111,58.8,74.2,51.7,61.6,37.4,26,2,92.9,4,3,4395402,125,16,14,Roland Garros
+Stan Wawrinka,Switzerland,2002,Clay,328,122,61.4,71.6,54.7,57.7,42.4,18,7,72.0,5,3,4376608,125,17,12,Roland Garros
+Stan Wawrinka,Switzerland,2003,Clay,326,98,63.7,70.2,52.2,60.4,42.4,18,6,75.0,5,3,4949462,94,18,14,Roland Garros
+Stan Wawrinka,Switzerland,2004,Clay,335,95,66.4,74.1,49.2,62.5,41.6,34,2,94.4,5,3,5279533,76,19,12,Roland Garros
+Stan Wawrinka,Switzerland,2005,Clay,451,56,63.8,71.0,51.1,63.0,38.9,35,2,94.6,4,3,4872492,69,20,17,Roland Garros
+Stan Wawrinka,Switzerland,2006,Clay,453,65,65.6,75.0,51.9,66.8,39.1,41,2,95.3,5,3,5930303,77,21,15,Roland Garros
+Stan Wawrinka,Switzerland,2007,Clay,448,65,69.0,78.2,54.9,61.1,44.6,49,2,96.1,6,3,6991071,50,22,18,Roland Garros
+Stan Wawrinka,Switzerland,2008,Clay,477,54,67.8,76.9,58.1,67.7,39.8,48,2,96.0,8,3,7596370,63,23,20,Roland Garros
+Stan Wawrinka,Switzerland,2009,Clay,532,55,65.8,80.8,53.9,65.3,41.4,53,2,96.4,8,3,8359294,35,24,20,Roland Garros
+Stan Wawrinka,Switzerland,2010,Clay,561,52,69.2,75.5,55.3,68.6,44.5,42,2,95.5,7,3,7759823,28,25,21,Roland Garros
+Stan Wawrinka,Switzerland,2011,Clay,562,28,72.6,79.1,58.5,69.6,44.1,52,2,96.3,8,3,7736430,29,26,19,Roland Garros
+Stan Wawrinka,Switzerland,2012,Clay,550,41,74.7,75.1,58.3,66.0,45.6,47,2,95.9,8,3,9043349,38,27,18,Roland Garros
+Stan Wawrinka,Switzerland,2013,Hard,731,41,71.8,77.5,53.5,63.4,45.2,49,2,96.1,10,3,9938268,32,28,22,Roland Garros
+Stan Wawrinka,Switzerland,2014,Clay,587,44,70.6,78.3,56.8,67.8,46.1,46,2,95.8,8,3,8637428,37,29,19,Roland Garros
+Stan Wawrinka,Switzerland,2015,Clay,502,55,65.6,75.9,52.2,66.2,43.0,47,2,95.9,8,3,8869517,29,30,20,Roland Garros
+Stan Wawrinka,Switzerland,2016,Clay,454,49,70.3,78.7,56.2,65.8,47.8,37,2,94.9,7,3,7992556,39,31,18,Roland Garros
+Stan Wawrinka,Switzerland,2017,Clay,481,63,72.0,73.4,52.5,63.6,39.8,43,2,95.6,7,3,7268761,62,32,22,Roland Garros
+Stan Wawrinka,Switzerland,2018,Clay,450,59,65.8,72.9,54.1,63.0,36.5,46,2,95.8,7,3,6855386,76,33,15,Roland Garros
+Stan Wawrinka,Switzerland,2019,Clay,392,68,67.6,73.2,53.6,59.6,39.4,31,2,93.9,5,3,5108133,68,34,16,Roland Garros
+Stan Wawrinka,Switzerland,2020,Clay,359,73,68.0,75.6,48.8,62.7,41.0,29,6,82.9,5,3,4939047,92,35,17,Roland Garros
+Stan Wawrinka,Switzerland,2021,Clay,338,92,62.7,69.0,53.1,59.4,35.3,25,2,92.6,2,3,4359789,99,36,11,Roland Garros
+Stan Wawrinka,Switzerland,2022,Clay,249,91,61.0,74.4,47.6,64.6,37.7,28,2,93.3,2,3,4840551,109,37,14,Roland Garros
+Stan Wawrinka,Switzerland,2023,Clay,218,96,62.0,71.5,47.6,56.1,36.3,29,2,93.5,2,3,3536448,112,38,9,Roland Garros
+Stan Wawrinka,Switzerland,2024,Clay,223,117,59.8,71.0,50.1,54.8,38.9,29,2,93.5,2,3,3837775,126,39,15,Roland Garros

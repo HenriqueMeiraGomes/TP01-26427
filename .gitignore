@@ -1,0 +1,20 @@
+﻿# === TP01 ISI ===
+# Ambientes e dependências
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Ficheiros sensíveis
+.env
+*.log
+criar_bd_tp1.sql
+
+# Saídas geradas
+logs/
+data/output/
+dataint/flows.json   # pode exportar mas cuidado com credenciais
+
+# Sistema
+.DS_Store
+Thumbs.db
